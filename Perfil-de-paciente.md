@@ -1,0 +1,1 @@
+Para ver el perfil de un paciente es necesario presionar la carta en la que se encuentra, las cartas son los elementos que se presentan en la pantalla de menú principal.
